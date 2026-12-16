@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>50133 Prairie Point Ct, Ames, IA 50014 | Katie Riedeman</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#252526; --soft:#5d5d60; --gold:#BEAF87; --gold-d:#8f7f55;
+    --cream:#f7f4ee; --line:#e6e0d3; --white:#fff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:16px}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;letter-spacing:.2px}
+  h2{font-size:2.1rem;margin-bottom:6px}
+  .eyebrow{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-d);font-weight:600;margin-bottom:8px}
+  section{padding:72px 0}
+  section.alt{background:var(--cream)}
+
+  /* top bar */
+  .bar{position:sticky;top:0;z-index:20;background:rgba(37,37,38,.96);color:#fff}
+  .bar .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
+  .brand{font-family:"Cormorant Garamond",serif;font-size:1.25rem;font-weight:600;white-space:nowrap}
+  .brand span{color:var(--gold)}
+  .nav{display:flex;gap:22px;font-size:.85rem}
+  .nav a{text-decoration:none;opacity:.85}
+  .nav a:hover{opacity:1;color:var(--gold)}
+  @media(max-width:760px){.nav{display:none}}
+  .btn{display:inline-block;background:var(--gold);color:var(--ink);text-decoration:none;font-weight:600;font-size:.88rem;padding:10px 18px;border-radius:2px;border:0;cursor:pointer}
+  .btn:hover{background:#cfc29e}
+  .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
+  .btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+  .btn.dark{background:var(--ink);color:#fff}
+  .btn.dark:hover{background:#3a3a3c}
+
+  /* hero */
+  .hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;background:#333 url("img/exterior-1.jpg") center 62%/cover no-repeat}
+  .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.72) 100%)}
+  .hero .wrap{position:relative;padding-bottom:56px;width:100%}
+  .tag{display:inline-block;background:var(--gold);color:var(--ink);font-size:.7rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;padding:6px 12px;margin-bottom:16px}
+  .hero h1{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.08}
+  .hero .city{font-size:1.1rem;opacity:.9;margin-top:6px}
+  .hero .price{font-family:"Cormorant Garamond",serif;font-size:2.4rem;color:var(--gold);margin-top:14px}
+  .hero .cta{margin-top:20px;display:flex;gap:12px;flex-wrap:wrap}
+
+  /* stats */
+  .stats{background:var(--ink);color:#fff}
+  .stats .wrap{display:grid;grid-template-columns:repeat(6,1fr);text-align:center}
+  .stat{padding:22px 8px;border-right:1px solid rgba(255,255,255,.12)}
+  .stat:last-child{border-right:0}
+  .stat b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.7rem;color:var(--gold);font-weight:600}
+  .stat small{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+  @media(max-width:760px){.stats .wrap{grid-template-columns:repeat(3,1fr)}.stat:nth-child(3){border-right:0}.stat:nth-child(-n+3){border-bottom:1px solid rgba(255,255,255,.12)}}
+
+  /* about */
+  .about{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:start}
+  .about p{color:var(--soft);margin-top:14px}
+  .highlights{list-style:none;border:1px solid var(--line);padding:26px 28px;background:var(--white)}
+  .highlights h3{font-size:1.4rem;margin-bottom:10px}
+  .highlights li{padding:9px 0 9px 26px;position:relative;border-bottom:1px solid var(--line);font-size:.95rem}
+  .highlights li:last-child{border-bottom:0}
+  .highlights li:before{content:"";position:absolute;left:2px;top:17px;width:10px;height:10px;border:2px solid var(--gold);transform:rotate(45deg)}
+  @media(max-width:860px){.about{grid-template-columns:1fr}}
+
+  /* gallery */
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:26px}
+  .gallery button{border:0;padding:0;cursor:zoom-in;background:#eee;aspect-ratio:3/2;overflow:hidden}
+  .gallery button.big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .gallery button:hover img{transform:scale(1.04)}
+  .gallery button.hide{display:none}
+  .more{margin-top:18px;text-align:center}
+  @media(max-width:760px){.gallery{grid-template-columns:repeat(2,1fr)}}
+
+  .lb{position:fixed;inset:0;background:rgba(15,15,16,.95);z-index:50;display:none;align-items:center;justify-content:center}
+  .lb.open{display:flex}
+  .lb img{max-width:92vw;max-height:84vh;object-fit:contain}
+  .lb .x,.lb .pv,.lb .nx{position:absolute;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer;padding:12px 18px;opacity:.8}
+  .lb .x{top:10px;right:14px;font-size:2rem}
+  .lb .pv{left:8px;top:50%;transform:translateY(-50%)}
+  .lb .nx{right:8px;top:50%;transform:translateY(-50%)}
+  .lb .ct{position:absolute;bottom:18px;color:#ccc;font-size:.85rem;letter-spacing:.1em}
+
+  /* details */
+  .details{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:28px}
+  .card{background:var(--white);border:1px solid var(--line);padding:24px 26px}
+  .card h3{font-size:1.35rem;margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--gold)}
+  .card dl{display:grid;grid-template-columns:auto 1fr;gap:7px 14px;font-size:.92rem}
+  .card dt{color:var(--soft)}
+  .card dd{text-align:right;font-weight:500}
+  @media(max-width:860px){.details{grid-template-columns:1fr}}
+
+  /* neighborhood */
+  .hood-intro{color:var(--soft);max-width:760px;margin-top:10px}
+  .places{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:30px}
+  .group h3{font-size:1.35rem;margin-bottom:8px;display:flex;align-items:center;gap:10px}
+  .group h3 svg{width:22px;height:22px;stroke:var(--gold-d);fill:none;stroke-width:1.7}
+  .row{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+  .row span:last-child{color:var(--gold-d);font-weight:600;white-space:nowrap}
+  .row em{display:block;font-style:normal;color:var(--soft);font-size:.8rem}
+  .note{font-size:.8rem;color:var(--soft);margin-top:22px}
+  @media(max-width:760px){.places{grid-template-columns:1fr}}
+
+  /* links */
+  .links{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+  @media(max-width:960px){.links{grid-template-columns:repeat(2,1fr)}}
+  .link{display:flex;flex-direction:column;justify-content:space-between;gap:10px;text-decoration:none;border:1px solid var(--line);padding:22px;background:var(--white);transition:border-color .2s,transform .2s}
+  .link:hover{border-color:var(--gold);transform:translateY(-2px)}
+  .link b{font-family:"Cormorant Garamond",serif;font-size:1.35rem;font-weight:600}
+  .link small{color:var(--soft);font-size:.85rem}
+  .link span{color:var(--gold-d);font-weight:600;font-size:.85rem}
+  @media(max-width:760px){.links{grid-template-columns:1fr}}
+
+  /* agent */
+  .agent{background:var(--ink);color:#fff}
+  .agent .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+  .agent h2{color:#fff}
+  .agent p{opacity:.85;margin-top:10px}
+  .contact{border:1px solid rgba(190,175,135,.5);padding:28px}
+  .contact div{padding:9px 0;border-bottom:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;gap:12px}
+  .contact div:last-of-type{border-bottom:0}
+  .contact small{opacity:.65;text-transform:uppercase;letter-spacing:.14em;font-size:.7rem}
+  .contact a{color:var(--gold);text-decoration:none}
+  .contact .cta a.btn{color:var(--ink);background:var(--gold);font-size:.95rem;padding:12px 22px}
+  .contact .cta a.btn:hover{background:#fff}
+  .contact .cta a.btn.ghost{background:transparent;color:#fff;border:1px solid #fff}
+  .contact .cta a.btn.ghost:hover{background:#fff;color:var(--ink)}
+  .contact .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .social{display:flex;gap:16px;margin-top:18px;font-size:.85rem}
+  .social a{color:#fff;opacity:.8}
+  @media(max-width:860px){.agent .wrap{grid-template-columns:1fr}}
+
+  footer{background:#1a1a1b;color:#aaa;font-size:.76rem;padding:26px 0;text-align:center;line-height:1.7}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <div class="brand">Team <span>Riedeman</span></div>
+    <nav class="nav">
+      <a href="#photos">Photos</a><a href="#details">Details</a><a href="#neighborhood">Neighborhood</a><a href="#links">Links</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="#contact">Schedule a Showing</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="tag">For Sale &middot; Walk-Out Ranch</div>
+    <h1>50133 Prairie Point Ct</h1>
+    <div class="city">Ames, IA 50014 &middot; Prairie Valley</div>
+    <div class="price">$785,000</div>
+    <div class="cta">
+      <a class="btn" href="#photos">View Photos</a>
+      <a class="btn ghost" href="#contact">Contact Katie</a>
+    </div>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>5</b><small>Bedrooms</small></div>
+    <div class="stat"><b>3</b><small>Baths</small></div>
+    <div class="stat"><b>2,008</b><small>Main Level Sq Ft</small></div>
+    <div class="stat"><b>3</b><small>Car Garage</small></div>
+    <div class="stat"><b>2024</b><small>Year Built</small></div>
+    <div class="stat"><b>$700</b><small>HOA / Yr</small></div>
+  </div>
+</div>
+
+<section class="alt" id="about">
+  <div class="wrap about">
+    <div>
+      <div class="eyebrow">Welcome Home</div>
+      <h2>Everyday living, wide-open prairie views</h2>
+      <p>Welcome to 50133 Prairie Point Ct, Ames, IA 50014, in the highly desired Prairie Valley Development. Set on just over 3/4 of an acre backing to Story County Conservation Land, this is where everyday living meets the kind of setting that's hard to find.</p>
+      <p>From the moment you walk in, it just feels right. Natural light fills the space, the living room fireplace invites you to slow down, and the built-ins add that perfect touch of character. The kitchen is the heart of it all &mdash; featuring a large quartz island, custom cabinetry, walk-in pantry, and a dining space ready for everything from quiet mornings to full gatherings. Step out to the covered deck and take in the peaceful prairie views.</p>
+      <p>The primary suite is your own private retreat with big windows overlooking the backyard, a soaker tub, tile shower, dual vanity, and walk-in closet. The main floor also offers two additional bedrooms, a full bath, laundry, and a mudroom with lockers off the 3-car garage.</p>
+      <p>Downstairs is built for entertaining with 1,700 finished sq ft, an upscale wet bar, 2 bedrooms, a full bath, and a generous amount of storage space. Walk out to the patio, unwind in the hot tub, and enjoy those wide-open Iowa views.</p>
+    </div>
+    <ul class="highlights">
+      <h3>Highlights</h3>
+      <li>0.77-acre lot backing to Story County Conservation Land</li>
+      <li>Covered deck with prairie views</li>
+      <li>Walk-out lower level to patio &amp; hot tub</li>
+      <li>Large quartz island, custom cabinetry &amp; walk-in pantry</li>
+      <li>Living room fireplace with built-ins</li>
+      <li>Primary suite with soaker tub, tile shower, dual vanity &amp; walk-in closet</li>
+      <li>Main-floor laundry &amp; mudroom with lockers</li>
+      <li>1,700 finished sq ft lower level with upscale wet bar</li>
+      <li>3-car attached garage</li>
+    </ul>
+  </div>
+</section>
+
+<section id="photos">
+  <div class="wrap">
+    <div class="eyebrow">Gallery</div>
+    <h2>Take a look inside</h2>
+    <div class="gallery" id="gallery"></div>
+    <div class="more"><button class="btn dark" id="moreBtn">View all <span id="count"></span> photos</button></div>
+  </div>
+</section>
+
+<div class="lb" id="lb" role="dialog" aria-label="Photo viewer">
+  <button class="x" aria-label="Close">&times;</button>
+  <button class="pv" aria-label="Previous">&#8249;</button>
+  <img alt="">
+  <button class="nx" aria-label="Next">&#8250;</button>
+  <div class="ct"></div>
+</div>
+
+<section class="alt" id="details">
+  <div class="wrap">
+    <div class="eyebrow">Property Details</div>
+    <h2>The particulars</h2>
+    <div class="details">
+      <div class="card">
+        <h3>Home</h3>
+        <dl>
+          <dt>Type</dt><dd>Ranch, single family</dd>
+          <dt>Bedrooms</dt><dd>5 (3 main &middot; 2 lower)</dd>
+          <dt>Bathrooms</dt><dd>3 full (2 main &middot; 1 lower)</dd>
+          <dt>Main Level</dt><dd>2,008 sq ft</dd>
+          <dt>Lower Level</dt><dd>2,008 sq ft &middot; 1,700 finished &middot; walk-out</dd>
+          <dt>Year Built</dt><dd>2024</dd>
+          <dt>Builder</dt><dd>Prestige</dd>
+          <dt>Lot</dt><dd>0.77 acre (33,541 sq ft)</dd>
+          <dt>Exterior</dt><dd>Fiber cement board</dd>
+          <dt>Roof</dt><dd>Asphalt shingle</dd>
+          <dt>Garage</dt><dd>3-car attached</dd>
+          <dt>Outdoor</dt><dd>Covered deck, patio, hot tub</dd>
+        </dl>
+      </div>
+      <div class="card">
+        <h3>Interior &amp; Systems</h3>
+        <dl>
+          <dt>Flooring</dt><dd>Hardwood, carpet, tile</dd>
+          <dt>Fireplace</dt><dd>Gas, direct vent</dd>
+          <dt>Laundry</dt><dd>Main floor</dd>
+          <dt>Other Rooms</dt><dd>Mudroom, pantry, lower-level family room</dd>
+          <dt>Extras</dt><dd>Wet bar, ceiling fans, window treatments</dd>
+          <dt>Heat</dt><dd>Forced air, propane (tank rented)</dd>
+          <dt>Cooling</dt><dd>Central air</dd>
+          <dt>Water / Sewer</dt><dd>Rural water / septic</dd>
+          <dt>Also</dt><dd>Passive radon system, sump pump, heat recovery ventilation</dd>
+          <dt>Trim</dt><dd>Painted</dd>
+          <dt>Included</dt><dd>Refrigerator, stove, cooktop, microwave, dishwasher, washer, dryer</dd>
+        </dl>
+      </div>
+      <div class="card">
+        <h3>Costs &amp; HOA</h3>
+        <dl>
+          <dt>List Price</dt><dd>$785,000</dd>
+          <dt>Price / Sq Ft</dt><dd>$391 (main level)</dd>
+          <dt>Annual Taxes</dt><dd>$10*</dd>
+          <dt>HOA Dues</dt><dd>$700 / year</dd>
+          <dt>Association</dt><dd>Prairie Valley HOA</dd>
+          <dt>Subdivision</dt><dd>Prairie Valley</dd>
+          <dt>School District</dt><dd>Gilbert</dd>
+          <dt>Terms</dt><dd>Cash, Conventional, VA</dd>
+          <dt>MLS #</dt><dd>69686 &middot; 736813</dd>
+        </dl>
+      </div>
+    </div>
+    <p class="note">*Tax figure is as currently shown in the MLS and may not reflect taxes on the completed home. Buyers should verify future taxes with the Story County Assessor.</p>
+  </div>
+</section>
+
+<section id="neighborhood">
+  <div class="wrap">
+    <div class="eyebrow">Location</div>
+    <h2>Around the neighborhood</h2>
+    <p class="hood-intro">50133 Prairie Point Ct sits in the Prairie Valley neighborhood northwest of Ames, around the corner from Story County Conservation's Prairie Valley Preserve and a few minutes west of Gilbert. Here's how far it is to everyday stops and local favorites.</p>
+
+    <div class="places">
+      <div class="group">
+        <h3><svg viewBox="0 0 24 24"><path d="M12 2l5 8h-3l4 6h-5v6h-2v-6H6l4-6H7z"/></svg>Parks &amp; Outdoors</h3>
+        <div class="row"><span>Prairie Valley Preserve<em>Prairie, wetland &amp; one-mile grass trail</em></span><span>0.2 mi &middot; ~5 min walk</span></div>
+        <div class="row"><span>Ames Golf &amp; Country Club<em>5752 George W Carver Ave</em></span><span>4.3 mi &middot; 7 min</span></div>
+        <div class="row"><span>Ada Hayden Heritage Park<em>Lake &amp; trails</em></span><span>6.6 mi &middot; 10 min</span></div>
+        <div class="row"><span>Moore Memorial Park<em>3050 Northridge Pkwy</em></span><span>6.7 mi &middot; 11 min</span></div>
+        <div class="row"><span>McFarland Park<em>56461 180th St</em></span><span>7.3 mi &middot; 13 min</span></div>
+      </div>
+
+      <div class="group">
+        <h3><svg viewBox="0 0 24 24"><path d="M3 10l9-6 9 6M5 10v10h14V10M10 20v-6h4v6"/></svg>Schools</h3>
+        <div class="row"><span>Gilbert Elementary School (PK&ndash;2)<em>109 Rothmoor Dr, Gilbert</em></span><span>2.8 mi &middot; 6 min</span></div>
+        <div class="row"><span>Gilbert Intermediate School (3&ndash;5)<em>103 Mathews Dr, Gilbert</em></span><span>2.8 mi &middot; 6 min</span></div>
+        <div class="row"><span>Gilbert Middle School (6&ndash;8)<em>201 E Mathews Dr, Gilbert</em></span><span>3.2 mi &middot; 7 min</span></div>
+        <div class="row"><span>Gilbert High School (9&ndash;12)<em>312 Gretten St, Gilbert</em></span><span>3.2 mi &middot; 7 min</span></div>
+      </div>
+
+      <div class="group">
+        <h3><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>Attractions &amp; Entertainment</h3>
+        <div class="row"><span>Iowa State University<em>Memorial Union</em></span><span>8.5 mi &middot; 17 min</span></div>
+        <div class="row"><span>Jack Trice Stadium<em>Iowa State football</em></span><span>9.9 mi &middot; 18 min</span></div>
+        <div class="row"><span>Downtown Ames<em>Main Street shops &amp; restaurants</em></span><span>9.5 mi &middot; 18 min</span></div>
+        <div class="row"><span>Reiman Gardens<em>1407 University Blvd</em></span><span>9.8 mi &middot; 19 min</span></div>
+      </div>
+
+      <div class="group">
+        <h3><svg viewBox="0 0 24 24"><path d="M5 7h14l-1.5 12h-11zM9 7a3 3 0 016 0"/></svg>Shopping &amp; Travel</h3>
+        <div class="row"><span>Fareway<em>Groceries &mdash; 3619 Stange Rd</em></span><span>6.2 mi &middot; 11 min</span></div>
+        <div class="row"><span>Hy-Vee<em>Groceries &mdash; 3800 Lincoln Way</em></span><span>8.0 mi &middot; 12 min</span></div>
+        <div class="row"><span>North Grand Mall<em>2801 Grand Ave</em></span><span>8.0 mi &middot; 13 min</span></div>
+        <div class="row"><span>Des Moines International Airport<em>5800 Fleur Dr, Des Moines</em></span><span>52.7 mi &middot; ~1 hr</span></div>
+      </div>
+
+    </div>
+
+    <p class="note">School District: Gilbert Community School District. School assignments can change &mdash; buyers should confirm with the <a href="https://gilbertcsd.org">Gilbert district</a>. Drive times are from Google Maps in typical traffic and will vary.</p>
+    <p style="margin-top:22px"><a class="btn dark" href="https://www.google.com/maps/search/?api=1&query=50133+Prairie+Point+Ct%2C+Ames%2C+IA+50014">Open in Google Maps</a></p>
+  </div>
+</section>
+
+<section class="alt" id="links">
+  <div class="wrap">
+    <div class="eyebrow">See It Online</div>
+    <h2>More ways to view this listing</h2>
+    <div class="links">
+      <a class="link" href="https://www.zillow.com/homedetails/50133-Prairie-Point-Ct-Ames-IA-50014/461240706_zpid/?view=public">
+        <div><b>Zillow</b><br><small>Photos, payment estimate &amp; history</small></div><span>View on Zillow &rarr;</span>
+      </a>
+      <a class="link" href="https://katieriedeman.com/listing/IA/Ames/50133-Prairie-Point-Court-50014/231255267">
+        <div><b>Century 21</b><br><small>Full listing on KatieRiedeman.com</small></div><span>View on Century 21 &rarr;</span>
+      </a>
+      <a class="link" href="https://www.realtor.com/realestateandhomes-detail/50133-Prairie-Point-Ct_Ames_IA_50014_M93815-46827">
+        <div><b>Realtor.com</b><br><small>Photos, details &amp; neighborhood info</small></div><span>View on Realtor.com &rarr;</span>
+      </a>
+      <a class="link" href="https://www.google.com/maps/dir/?api=1&destination=50133+Prairie+Point+Ct%2C+Ames%2C+IA+50014">
+        <div><b>Map &amp; Directions</b><br><small>50133 Prairie Point Ct, Ames, IA 50014</small></div><span>Get directions &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="agent" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Listed By</div>
+      <h2>Katie Riedeman</h2>
+      <p>REALTOR&reg; with CENTURY 21 Signature Real Estate. Questions about this home or want to see it in person? Reach out anytime &mdash; showings are scheduled through ShowingTime, and I'm happy to set one up for you.</p>
+      <div class="social">
+        <a href="https://www.instagram.com/katieriedeman.realtor/">Instagram</a>
+        <a href="https://www.facebook.com/KatieRiedemanCentury21">Facebook</a>
+        <a href="https://www.tiktok.com/@katieriedeman">TikTok</a>
+        <a href="https://linktr.ee/katieriedeman">All links</a>
+      </div>
+    </div>
+    <div class="contact">
+      <div><small>Call / Text</small><a href="tel:+15157083115">(515) 708-3115</a></div>
+      <div><small>Email</small><a href="mailto:Katie@c21sre.com?subject=50133%20Prairie%20Point%20Ct%2C%20Ames">Katie@c21sre.com</a></div>
+      <div><small>Brokerage</small><span>CENTURY 21 Signature Real Estate</span></div>
+      <div class="cta">
+        <a class="btn" href="tel:+15157083115">Call Katie</a>
+        <a class="btn ghost" href="sms:+15157083115">Text to Schedule</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Katie Riedeman &middot; CENTURY 21 Signature Real Estate &middot; (515) 708-3115<br>
+    Information deemed reliable but not guaranteed and should be independently verified. Equal Housing Opportunity.
+  </div>
+</footer>
+
+<script>
+(function(){
+  var photos=["exterior-1"];
+  for(var i=1;i<=38;i++) photos.push("interior-"+i);
+  for(i=2;i<=11;i++) photos.push("exterior-"+i);
+  var SHOW=9, g=document.getElementById("gallery");
+  photos.forEach(function(p,i){
+    var b=document.createElement("button");
+    if(i===0) b.className="big";
+    if(i>=SHOW) b.classList.add("hide");
+    b.setAttribute("aria-label","Open photo "+(i+1));
+    var im=document.createElement("img");
+    im.src="img/"+p+".jpg"; im.loading="lazy"; im.alt="50133 Prairie Point Ct, Ames photo "+(i+1);
+    b.appendChild(im); b.onclick=function(){open(i)}; g.appendChild(b);
+  });
+  document.getElementById("count").textContent=photos.length;
+  var more=document.getElementById("moreBtn");
+  more.onclick=function(){g.querySelectorAll(".hide").forEach(function(x){x.classList.remove("hide")});more.parentNode.style.display="none"};
+
+  var lb=document.getElementById("lb"), li=lb.querySelector("img"), ct=lb.querySelector(".ct"), cur=0;
+  function show(){li.src="img/"+photos[cur]+".jpg";ct.textContent=(cur+1)+" / "+photos.length}
+  function open(i){cur=i;show();lb.classList.add("open")}
+  function close(){lb.classList.remove("open")}
+  function step(d){cur=(cur+d+photos.length)%photos.length;show()}
+  lb.querySelector(".x").onclick=close;
+  lb.querySelector(".pv").onclick=function(e){e.stopPropagation();step(-1)};
+  lb.querySelector(".nx").onclick=function(e){e.stopPropagation();step(1)};
+  lb.onclick=function(e){if(e.target===lb)close()};
+  document.addEventListener("keydown",function(e){if(!lb.classList.contains("open"))return;if(e.key==="Escape")close();if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)});
+  var sx=null;
+  lb.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});
+  lb.addEventListener("touchend",function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)step(dx<0?1:-1);sx=null});
+})();
+</script>
+</body>
+</html>
